@@ -71,7 +71,14 @@ public class MascotaDAO {
                     List<String> nombrePropietario = obtenerNombrePropietario(elem);	
                     
                     Integer idNum = Integer.parseInt(id);  
-                    Propietario pro = new Propietario(nombrePropietario.get(0));
+                    
+                    
+                    Propietario pro = null;
+                    if (!nombrePropietario.isEmpty()) {
+                        pro = new Propietario(nombrePropietario.get(0));
+                    }
+                    
+                    
                     Especie esp = null;
                     
                     if (especie.equals("PERRO")) {
@@ -88,8 +95,12 @@ public class MascotaDAO {
                     }
                     
 
-                    Mascota m = new Mascota(idNum, nombre, esp, pro);   
-                    mascotas.add(m);																				
+                    try {
+                        Mascota m = new Mascota(idNum, nombre, esp, pro);
+                        mascotas.add(m);
+                    } catch (VeterinariaException e) {
+                        logger.error("Mascota omitida: id " + id);
+                    }																				
                 }
             }
         }
@@ -99,13 +110,18 @@ public class MascotaDAO {
     }
     
     
-    private String obtenerTexto(Element padre, String etiqueta) {		 // Obtiene el texto de la etiqueta		
+    private String obtenerTexto(Element padre, String etiqueta) {
         String texto = "";
-        NodeList lista = padre.getElementsByTagName(etiqueta);   				
-        if (lista != null && lista.getLength() > 0 && lista.item(0) != null) {	
-            texto = lista.item(0).getTextContent().trim();						
+        boolean encontrado = false;
+        NodeList hijos = padre.getChildNodes();				// Devuelve una lista (NodeList) con todos los hijos directos de un nodo, en el orden en que aparecen en el XML.
+        for (int i = 0; i < hijos.getLength() && !encontrado; i++) {
+            Node hijo = hijos.item(i);
+            if (hijo.getNodeType() == Node.ELEMENT_NODE && hijo.getNodeName().equals(etiqueta)) {
+                texto = hijo.getTextContent().trim();
+                encontrado = true;
+            }
         }
-        return texto;															
+        return texto;
     }
     
     private String obtenerTextoAtributo(Element padre, String etiqueta) {		 // Obtiene el texto de la etiqueta		
