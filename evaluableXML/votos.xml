@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<votaciones>
+    <votosSindicato sindicato="CGT">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>23</localidad>
+    </colegio>
+    <votosSindicato sindicato="CGT">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>72</localidad>
+    </colegio>
+    <votosSindicato sindicato="ANPE">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>112</localidad>
+    </colegio>
+    <votosSindicato sindicato="null">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>30</localidad>
+    </colegio>
+    <votosSindicato sindicato="USTEA">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>140</localidad>
+    </colegio>
+    <votosSindicato sindicato="CSIF">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>51</localidad>
+    </colegio>
+    <votosSindicato sindicato="null">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>40</localidad>
+    </colegio>
+    <votosSindicato sindicato="UGT">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>89</localidad>
+    </colegio>
+    <votosSindicato sindicato="CCOO">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>15</localidad>
+    </colegio>
+    <votosSindicato sindicato="CSIF">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>30</localidad>
+    </colegio>
+    <votosSindicato sindicato="CCOO">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>26</localidad>
+    </colegio>
+    <votosSindicato sindicato="USTEA">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>122</localidad>
+    </colegio>
+    <votosSindicato sindicato="null">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>12</localidad>
+    </colegio>
+    <votosSindicato sindicato="USTEA">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>122</localidad>
+    </colegio>
+    <votosSindicato sindicato="ANPE">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>71</localidad>
+    </colegio>
+    <votosSindicato sindicato="CCOO">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>76</localidad>
+    </colegio>
+    <votosSindicato sindicato="CSIF">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>74</localidad>
+    </colegio>
+    <votosSindicato sindicato="ANPE">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>0</localidad>
+    </colegio>
+    <votosSindicato sindicato="USTEA">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>69</localidad>
+    </colegio>
+    <votosSindicato sindicato="ANPE">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>32</localidad>
+    </colegio>
+    <votosSindicato sindicato="CCOO">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>46</localidad>
+    </colegio>
+    <votosSindicato sindicato="null">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>53</localidad>
+    </colegio>
+    <votosSindicato sindicato="CGT">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>116</localidad>
+    </colegio>
+    <votosSindicato sindicato="CSIF">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>49</localidad>
+    </colegio>
+    <votosSindicato sindicato="CGT">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>157</localidad>
+    </colegio>
+    <votosSindicato sindicato="CCOO">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>24</localidad>
+    </colegio>
+    <votosSindicato sindicato="CCOO">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>87</localidad>
+    </colegio>
+    <votosSindicato sindicato="USTEA">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>30</localidad>
+    </colegio>
+    <votosSindicato sindicato="UGT">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>116</localidad>
+    </colegio>
+    <votosSindicato sindicato="CSIF">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>156</localidad>
+    </colegio>
+    <votosSindicato sindicato="CGT">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>0</localidad>
+    </colegio>
+    <votosSindicato sindicato="CSIF">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>95</localidad>
+    </colegio>
+    <votosSindicato sindicato="ANPE">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>152</localidad>
+    </colegio>
+    <votosSindicato sindicato="ANPE">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>159</localidad>
+    </colegio>
+    <votosSindicato sindicato="USTEA">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>27</localidad>
+    </colegio>
+    <votosSindicato sindicato="CSIF">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>90</localidad>
+    </colegio>
+    <votosSindicato sindicato="CGT">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>38</localidad>
+    </colegio>
+    <votosSindicato sindicato="UGT">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>123</localidad>
+    </colegio>
+    <votosSindicato sindicato="CGT">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>108</localidad>
+    </colegio>
+    <votosSindicato sindicato="UGT">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre/>
+        <localidad>60</localidad>
+    </colegio>
+    <votosSindicato colegio="SE-001" sindicato="UGT">
+        <numVotos/>
+    </votosSindicato>
+    <colegio>
+        <nombre>Mesa Sevilla Centro</nombre>
+        <localidad>38</localidad>
+    </colegio>
+</votaciones>

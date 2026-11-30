@@ -1,0 +1,198 @@
+2026-11-30 10:58:45.783 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.786 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.787 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.787 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.788 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.788 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.789 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.789 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.789 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.790 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.790 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.790 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.791 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.791 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.791 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.791 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.792 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.792 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.792 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.792 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.792 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.793 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.793 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.793 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.794 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.794 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.794 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.794 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.794 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.794 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.794 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.795 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.795 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.795 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.795 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.795 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.795 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.795 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.796 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.796 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 10:58:45.797 [main] ERROR Service.ServicioElecciones - Error al guardar las elecciones en el fichero XML: votos.xml
+java.lang.NullPointerException: null
+	at Service.EleccionesFunciones.registrarRecuentoVotos(EleccionesFunciones.java:233) [classes/:?]
+	at Repository.RepoElecciones.guardarEnFichero(RepoElecciones.java:39) [classes/:?]
+	at Service.ServicioElecciones.guardarVoto(ServicioElecciones.java:36) [classes/:?]
+	at Controller.GestionaElecciones.main(GestionaElecciones.java:20) [classes/:?]
+2026-11-30 10:58:45.801 [main] INFO  Controller.GestionaElecciones - Total de recuentos cargados: 41
+2026-11-30 10:58:45.802 [main] INFO  Controller.GestionaElecciones - [VotosSindicato [sindicato=CGT, numVotos=23], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0]]
+2026-11-30 11:01:03.493 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.678 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.682 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.683 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.684 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.684 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.685 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.685 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.685 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.686 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.686 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.686 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.687 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.687 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.687 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.687 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.687 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.688 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.688 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.688 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.689 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.689 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.689 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.690 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.690 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.690 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.690 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.690 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.691 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.691 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.691 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.691 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.691 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.692 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.692 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.692 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.692 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.693 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.693 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.693 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.693 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:01:34.694 [main] ERROR Service.ServicioElecciones - Error al guardar las elecciones en el fichero XML: votos.xml
+java.lang.NullPointerException: null
+	at Service.EleccionesFunciones.registrarRecuentoVotos(EleccionesFunciones.java:233) [classes/:?]
+	at Repository.RepoElecciones.guardarEnFichero(RepoElecciones.java:39) [classes/:?]
+	at Service.ServicioElecciones.guardarVoto(ServicioElecciones.java:36) [classes/:?]
+	at Controller.GestionaElecciones.main(GestionaElecciones.java:20) [classes/:?]
+2026-11-30 11:01:34.700 [main] INFO  Controller.GestionaElecciones - Total de recuentos cargados: 41
+2026-11-30 11:01:34.700 [main] INFO  Controller.GestionaElecciones - [VotosSindicato [sindicato=CGT, numVotos=23], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0]]
+2026-11-30 11:05:19.866 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.869 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.869 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.870 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.870 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.870 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.871 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.871 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.872 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.872 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.873 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.873 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.874 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.874 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.874 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.875 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.875 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.875 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.875 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.876 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.876 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.876 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.876 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.877 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.877 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.877 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.877 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.877 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.877 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.878 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.878 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.878 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.878 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.878 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.879 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.879 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.880 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.880 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.880 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.881 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:05:19.882 [main] ERROR Service.ServicioElecciones - Error al guardar las elecciones en el fichero XML: votos.xml
+java.lang.NullPointerException: null
+	at Service.EleccionesFunciones.registrarRecuentoVotos(EleccionesFunciones.java:233) [classes/:?]
+	at Repository.RepoElecciones.guardarEnFichero(RepoElecciones.java:39) [classes/:?]
+	at Service.ServicioElecciones.guardarVoto(ServicioElecciones.java:36) [classes/:?]
+	at Controller.GestionaElecciones.main(GestionaElecciones.java:20) [classes/:?]
+2026-11-30 11:05:19.887 [main] INFO  Controller.GestionaElecciones - Total de recuentos cargados: 41
+2026-11-30 11:05:19.887 [main] INFO  Controller.GestionaElecciones - [VotosSindicato [sindicato=CGT, numVotos=23], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0]]
+2026-11-30 11:06:20.056 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.059 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.059 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.060 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.060 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.061 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.061 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.061 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.062 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.063 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.063 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.064 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.064 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.064 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.065 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.065 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.065 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.066 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.066 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.066 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.067 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.067 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.068 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.068 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.069 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.069 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.069 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.070 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.070 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.070 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.070 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.070 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.071 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.071 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.071 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.071 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.071 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.071 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.072 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.072 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:06:20.073 [main] ERROR Service.ServicioElecciones - Error al guardar las elecciones en el fichero XML: votos.xml
+java.lang.NullPointerException: null
+	at Service.EleccionesFunciones.registrarRecuentoVotos(EleccionesFunciones.java:233) [classes/:?]
+	at Repository.RepoElecciones.guardarEnFichero(RepoElecciones.java:39) [classes/:?]
+	at Service.ServicioElecciones.guardarVoto(ServicioElecciones.java:36) [classes/:?]
+	at Controller.GestionaElecciones.main(GestionaElecciones.java:20) [classes/:?]
+2026-11-30 11:06:20.079 [main] INFO  Controller.GestionaElecciones - Total de recuentos cargados: 41
+2026-11-30 11:06:20.081 [main] INFO  Controller.GestionaElecciones - [VotosSindicato [sindicato=CGT, numVotos=23], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0], VotosSindicato [sindicato=null, numVotos=0]]
+2026-11-30 11:12:15.467 [main] ERROR Service.ServicioElecciones - No se ha podido crear VotoSindicato
+2026-11-30 11:12:15.469 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:12:15.470 [main] ERROR Service.ServicioElecciones - No es un string
+2026-11-30 11:12:15.492 [main] INFO  Controller.GestionaElecciones - Total de recuentos cargados: 40
+2026-11-30 11:12:15.493 [main] INFO  Controller.GestionaElecciones - [VotosSindicato [sindicato=CGT, numVotos=23], VotosSindicato [sindicato=CGT, numVotos=72], VotosSindicato [sindicato=ANPE, numVotos=112], VotosSindicato [sindicato=null, numVotos=30], VotosSindicato [sindicato=USTEA, numVotos=140], VotosSindicato [sindicato=CSIF, numVotos=51], VotosSindicato [sindicato=null, numVotos=40], VotosSindicato [sindicato=UGT, numVotos=89], VotosSindicato [sindicato=CCOO, numVotos=15], VotosSindicato [sindicato=CSIF, numVotos=30], VotosSindicato [sindicato=CCOO, numVotos=26], VotosSindicato [sindicato=USTEA, numVotos=122], VotosSindicato [sindicato=null, numVotos=12], VotosSindicato [sindicato=USTEA, numVotos=122], VotosSindicato [sindicato=ANPE, numVotos=71], VotosSindicato [sindicato=CCOO, numVotos=76], VotosSindicato [sindicato=CSIF, numVotos=74], VotosSindicato [sindicato=ANPE, numVotos=0], VotosSindicato [sindicato=USTEA, numVotos=69], VotosSindicato [sindicato=ANPE, numVotos=32], VotosSindicato [sindicato=CCOO, numVotos=46], VotosSindicato [sindicato=null, numVotos=53], VotosSindicato [sindicato=CGT, numVotos=116], VotosSindicato [sindicato=CSIF, numVotos=49], VotosSindicato [sindicato=CGT, numVotos=157], VotosSindicato [sindicato=CCOO, numVotos=24], VotosSindicato [sindicato=CCOO, numVotos=87], VotosSindicato [sindicato=USTEA, numVotos=30], VotosSindicato [sindicato=UGT, numVotos=116], VotosSindicato [sindicato=CSIF, numVotos=156], VotosSindicato [sindicato=CGT, numVotos=0], VotosSindicato [sindicato=CSIF, numVotos=95], VotosSindicato [sindicato=ANPE, numVotos=152], VotosSindicato [sindicato=ANPE, numVotos=159], VotosSindicato [sindicato=USTEA, numVotos=27], VotosSindicato [sindicato=CSIF, numVotos=90], VotosSindicato [sindicato=CGT, numVotos=38], VotosSindicato [sindicato=UGT, numVotos=123], VotosSindicato [sindicato=CGT, numVotos=108], VotosSindicato [sindicato=UGT, numVotos=60]]
