@@ -9,14 +9,14 @@ public class GestionaProductos {
     public static void main(String[] args) {
         ProductoService servicio = new ProductoService();
 
-        List<Producto> productos = servicio.obtenerProductos("Productos.xml");
+        List<Producto> productos = servicio.obtenerProductos("Lectura/Productos.xml");
         System.out.println("--- Todos los productos ---");
         for (int i = 0; i < productos.size(); i++) {
             System.out.println(productos.get(i));
         }
 
         List<Producto> stockMenor5 = servicio.obtenerProductosConStockMenorQue(5);
-        System.out.println("\n--- Productos con stock menor a 5 ---");
+        System.out.println("--- Productos con stock menor a 5 ---");
         for (int i = 0; i < stockMenor5.size(); i++) {
             System.out.println(stockMenor5.get(i));
         }

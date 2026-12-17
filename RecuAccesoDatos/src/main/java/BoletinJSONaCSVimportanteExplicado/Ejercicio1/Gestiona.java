@@ -13,7 +13,7 @@ public class Gestiona { // Gestiona nunca habla con repo, siempre con servicio.
         String rutaJsonLibros = args[0];
         String rutaJsonAutores = args[1];
         String paisBusqueda = "Estados Unidos";
-        String rutaCsv = "libros_eeuu.csv";
+        String rutaCsv = "src/main/resources/Escritura/libros_eeuu.csv";
 
         Repository repositorio = new Repository();
         Service servicio = new Service(repositorio);

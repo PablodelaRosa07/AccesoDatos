@@ -16,7 +16,7 @@ public class ProductoService {
 
     public ProductoService() {
         this.productoRepositorio = new ProductoRepositorio();
-        this.rutaResources = "src/main/resources/";
+        this.rutaResources = "src/main/resources/Lectura/";
     }
 
     public List<Producto> obtenerProductos(String nombreFichero) {

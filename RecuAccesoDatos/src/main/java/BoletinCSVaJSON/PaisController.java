@@ -133,7 +133,7 @@ public class PaisController {
     
     public void exportarContinenteJson(List<Pais> listaPaises, RepositorioPaises repo, Scanner sc) {
         System.out.println("Introduce el nombre del continente para exportar a JSON (ej. América, Europa): ");
-        String continente = sc.nextLine().trim();
+        String continente = "src/main/resources/Escritura/"+sc.nextLine().trim();
         
         try {
             repo.exportarPaisesPorContinente(continente, listaPaises);

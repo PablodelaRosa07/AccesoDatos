@@ -21,7 +21,7 @@ public class PeliculaRepositorio {
 
     // Constructores de la ruta del xml y de la lista sin parametros ()
     public PeliculaRepositorio() {
-        this.rutaResources = "src/main/resources/";
+        this.rutaResources = "src/main/resources/Lectura/";
         this.listaPeliculas = new ArrayList<Pelicula>();
     }
 
